@@ -32,7 +32,6 @@ The dataset contains **119,390 hotel bookings** from two types of hotels (City H
 - **City Hotel** has a significantly higher cancellation rate (41.73%) compared to **Resort Hotel** (27.76%)
 - Bookings with **lead time > 180 days** have a **57%** cancellation rate
 - **Groups** market segment shows the highest cancellation rate (**61%**)
-- **Non-Refundable** deposits combined with previous cancellations reach **almost 100%** cancellation rate
 - Revenue peaks during summer months (July – August)
 
 ---
